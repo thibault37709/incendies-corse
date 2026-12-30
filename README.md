@@ -55,6 +55,7 @@ Résultats sur la période de test, avec 10 % des feux signalés :
 ## Contenu du dépôt
 
 - `modele_grands_feux_xgboost.ipynb` : le notebook complet, avec le code, les résultats et les graphiques
+- [`tableau_de_bord_incendies_corse.pdf`](tableau_de_bord_incendies_corse.pdf) : le tableau de bord Power BI de l'équipe (8 pages), dont j'ai réalisé les pages sur la météo et sur le machine learning
 - `sql/` : des requêtes d'analyse écrites pour BigQuery
 
 | Requête | Question posée |
