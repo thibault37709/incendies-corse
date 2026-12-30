@@ -2,7 +2,7 @@
 
 Modèle d'alerte XGBoost qui estime, dès le départ d'un incendie, son risque de devenir un grand feu (10 ha et plus).
 
-Projet final du bootcamp Data Analyst & IA de La Capsule (2026), réalisé en équipe de 4. Ce dépôt contient ma partie du travail sur le modèle.
+Projet final du bootcamp Data Analyst & IA de La Capsule (2026), réalisé en équipe de 4. Ce dépôt contient mon travail sur le modèle et une sélection de mes requêtes SQL.
 
 **[Voir la présentation complète du projet](https://quaint-moose-a7e.notion.site/Incendies-en-Corse-1973-2025-Peut-on-identifier-les-futurs-grands-feux-4432b9bb930a8006b9bfc175c186da70)** (contexte, analyse météo, tableau de bord Power BI)
 
@@ -55,10 +55,19 @@ Résultats sur la période de test, avec 10 % des feux signalés :
 ## Contenu du dépôt
 
 - `modele_grands_feux_xgboost.ipynb` : le notebook complet, avec le code, les résultats et les graphiques
+- `sql/` : des requêtes d'analyse écrites pour BigQuery
+
+| Requête | Question posée |
+|---|---|
+| [`01_communes_incendies_repetes.sql`](sql/01_communes_incendies_repetes.sql) | Quelles communes sont touchées plusieurs fois la même année ? |
+| [`02_meteo_par_taille_incendie.sql`](sql/02_meteo_par_taille_incendie.sql) | Les grands feux éclatent-ils dans des conditions météo différentes ? |
+| [`03_pluie_30_jours_avant_incendie.sql`](sql/03_pluie_30_jours_avant_incendie.sql) | A-t-il moins plu avant les jours d'incendie qu'avant les autres jours ? |
+
+Les tables interrogées sont dans le projet BigQuery de l'équipe : les requêtes se lisent, mais ne peuvent pas être relancées telles quelles.
 
 ## Outils
 
-Python (Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib) · BigQuery
+Python (Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib) · SQL (BigQuery)
 
 ## Auteur
 
